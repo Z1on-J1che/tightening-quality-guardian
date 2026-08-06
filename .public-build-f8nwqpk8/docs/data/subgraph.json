@@ -1,0 +1,122 @@
+{
+  "coverage": "complete_for_point",
+  "edges": [
+    {
+      "relation": "verifies",
+      "source": "A-BATCH-COMPARE",
+      "target": "C-BATCH-FRICTION"
+    },
+    {
+      "relation": "verifies",
+      "source": "A-CAL-CHECK",
+      "target": "C-CAL-DRIFT"
+    },
+    {
+      "relation": "verifies",
+      "source": "A-SOCKET-CHECK",
+      "target": "C-SOCKET-WEAR"
+    },
+    {
+      "relation": "may_cause",
+      "source": "C-BATCH-FRICTION",
+      "target": "FM-PRELOAD-UNSTABLE"
+    },
+    {
+      "relation": "may_cause",
+      "source": "C-CAL-DRIFT",
+      "target": "FM-PRELOAD-UNSTABLE"
+    },
+    {
+      "relation": "may_cause",
+      "source": "C-SOCKET-WEAR",
+      "target": "FM-PRELOAD-UNSTABLE"
+    },
+    {
+      "relation": "affects",
+      "source": "FM-PRELOAD-UNSTABLE",
+      "target": "QC-TORQUE"
+    },
+    {
+      "relation": "controls",
+      "source": "P03",
+      "target": "QC-ANGLE"
+    },
+    {
+      "relation": "controls",
+      "source": "P03",
+      "target": "QC-TORQUE"
+    },
+    {
+      "relation": "has_equipment",
+      "source": "ST-FAS-07",
+      "target": "TOOL-TG-07"
+    },
+    {
+      "relation": "executes",
+      "source": "TOOL-TG-07",
+      "target": "P03"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A-BATCH-COMPARE",
+      "name": "批次对照抽检",
+      "type": "Action"
+    },
+    {
+      "id": "A-CAL-CHECK",
+      "name": "标准器复核",
+      "type": "Action"
+    },
+    {
+      "id": "A-SOCKET-CHECK",
+      "name": "套筒状态检查",
+      "type": "Action"
+    },
+    {
+      "id": "C-BATCH-FRICTION",
+      "name": "连接件批次摩擦特性变化",
+      "type": "Cause"
+    },
+    {
+      "id": "C-CAL-DRIFT",
+      "name": "工具标定漂移",
+      "type": "Cause"
+    },
+    {
+      "id": "C-SOCKET-WEAR",
+      "name": "套筒或批头磨损",
+      "type": "Cause"
+    },
+    {
+      "id": "FM-PRELOAD-UNSTABLE",
+      "name": "关键连接预紧力不稳定",
+      "type": "FailureMode"
+    },
+    {
+      "id": "P03",
+      "name": "关键紧固点 P03",
+      "type": "FasteningPoint"
+    },
+    {
+      "id": "QC-ANGLE",
+      "name": "拧紧角度",
+      "type": "QualityCharacteristic"
+    },
+    {
+      "id": "QC-TORQUE",
+      "name": "安装扭矩",
+      "type": "QualityCharacteristic"
+    },
+    {
+      "id": "ST-FAS-07",
+      "name": "总装关键拧紧工位（模拟）",
+      "type": "Station"
+    },
+    {
+      "id": "TOOL-TG-07",
+      "name": "电动拧紧工具（模拟）",
+      "type": "Equipment"
+    }
+  ]
+}

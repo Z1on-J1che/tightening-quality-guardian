@@ -1,0 +1,1082 @@
+[
+  {
+    "angle_deg": 93.214,
+    "current_a": 6.63,
+    "event_id": "EVT-00401",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:22:00",
+    "torque_nm": 50.087
+  },
+  {
+    "angle_deg": 91.209,
+    "current_a": 6.538,
+    "event_id": "EVT-00402",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:24:00",
+    "torque_nm": 46.852
+  },
+  {
+    "angle_deg": 91.419,
+    "current_a": 6.551,
+    "event_id": "EVT-00403",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:26:00",
+    "torque_nm": 49.106
+  },
+  {
+    "angle_deg": 90.766,
+    "current_a": 6.64,
+    "event_id": "EVT-00404",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:28:00",
+    "torque_nm": 48.386
+  },
+  {
+    "angle_deg": 93.71,
+    "current_a": 6.457,
+    "event_id": "EVT-00405",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:30:00",
+    "torque_nm": 47.812
+  },
+  {
+    "angle_deg": 97.969,
+    "current_a": 6.346,
+    "event_id": "EVT-00406",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:32:00",
+    "torque_nm": 47.142
+  },
+  {
+    "angle_deg": 92.136,
+    "current_a": 6.256,
+    "event_id": "EVT-00407",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:34:00",
+    "torque_nm": 46.082
+  },
+  {
+    "angle_deg": 96.414,
+    "current_a": 6.355,
+    "event_id": "EVT-00408",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:36:00",
+    "torque_nm": 48.077
+  },
+  {
+    "angle_deg": 93.944,
+    "current_a": 6.281,
+    "event_id": "EVT-00409",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:38:00",
+    "torque_nm": 47.948
+  },
+  {
+    "angle_deg": 95.345,
+    "current_a": 6.493,
+    "event_id": "EVT-00410",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:40:00",
+    "torque_nm": 48.291
+  },
+  {
+    "angle_deg": 92.366,
+    "current_a": 6.502,
+    "event_id": "EVT-00411",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:42:00",
+    "torque_nm": 46.954
+  },
+  {
+    "angle_deg": 97.995,
+    "current_a": 6.44,
+    "event_id": "EVT-00412",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:44:00",
+    "torque_nm": 48.11
+  },
+  {
+    "angle_deg": 95.203,
+    "current_a": 6.237,
+    "event_id": "EVT-00413",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:46:00",
+    "torque_nm": 48.734
+  },
+  {
+    "angle_deg": 96.145,
+    "current_a": 6.65,
+    "event_id": "EVT-00414",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:48:00",
+    "torque_nm": 47.913
+  },
+  {
+    "angle_deg": 96.968,
+    "current_a": 6.313,
+    "event_id": "EVT-00415",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:50:00",
+    "torque_nm": 48.094
+  },
+  {
+    "angle_deg": 95.167,
+    "current_a": 6.401,
+    "event_id": "EVT-00416",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:52:00",
+    "torque_nm": 48.405
+  },
+  {
+    "angle_deg": 97.003,
+    "current_a": 6.523,
+    "event_id": "EVT-00417",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:54:00",
+    "torque_nm": 48.426
+  },
+  {
+    "angle_deg": 95.785,
+    "current_a": 6.343,
+    "event_id": "EVT-00418",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:56:00",
+    "torque_nm": 48.022
+  },
+  {
+    "angle_deg": 97.072,
+    "current_a": 6.159,
+    "event_id": "EVT-00419",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T11:58:00",
+    "torque_nm": 47.946
+  },
+  {
+    "angle_deg": 93.368,
+    "current_a": 6.446,
+    "event_id": "EVT-00420",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:00:00",
+    "torque_nm": 49.524
+  },
+  {
+    "angle_deg": 95.625,
+    "current_a": 6.156,
+    "event_id": "EVT-00421",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:02:00",
+    "torque_nm": 48.65
+  },
+  {
+    "angle_deg": 95.768,
+    "current_a": 6.472,
+    "event_id": "EVT-00422",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:04:00",
+    "torque_nm": 47.665
+  },
+  {
+    "angle_deg": 96.863,
+    "current_a": 6.424,
+    "event_id": "EVT-00423",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:06:00",
+    "torque_nm": 48.164
+  },
+  {
+    "angle_deg": 94.765,
+    "current_a": 6.289,
+    "event_id": "EVT-00424",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:08:00",
+    "torque_nm": 48.629
+  },
+  {
+    "angle_deg": 92.189,
+    "current_a": 6.433,
+    "event_id": "EVT-00425",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:10:00",
+    "torque_nm": 48.212
+  },
+  {
+    "angle_deg": 97.304,
+    "current_a": 6.366,
+    "event_id": "EVT-00426",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:12:00",
+    "torque_nm": 48.355
+  },
+  {
+    "angle_deg": 95.358,
+    "current_a": 6.449,
+    "event_id": "EVT-00427",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:14:00",
+    "torque_nm": 48.192
+  },
+  {
+    "angle_deg": 91.012,
+    "current_a": 6.424,
+    "event_id": "EVT-00428",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:16:00",
+    "torque_nm": 47.777
+  },
+  {
+    "angle_deg": 94.097,
+    "current_a": 6.422,
+    "event_id": "EVT-00429",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:18:00",
+    "torque_nm": 49.271
+  },
+  {
+    "angle_deg": 93.044,
+    "current_a": 6.628,
+    "event_id": "EVT-00430",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:20:00",
+    "torque_nm": 48.154
+  },
+  {
+    "angle_deg": 93.393,
+    "current_a": 6.328,
+    "event_id": "EVT-00431",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:22:00",
+    "torque_nm": 49.133
+  },
+  {
+    "angle_deg": 92.258,
+    "current_a": 6.56,
+    "event_id": "EVT-00432",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:24:00",
+    "torque_nm": 47.698
+  },
+  {
+    "angle_deg": 98.46,
+    "current_a": 6.429,
+    "event_id": "EVT-00433",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:26:00",
+    "torque_nm": 47.386
+  },
+  {
+    "angle_deg": 97.312,
+    "current_a": 6.363,
+    "event_id": "EVT-00434",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:28:00",
+    "torque_nm": 47.587
+  },
+  {
+    "angle_deg": 96.651,
+    "current_a": 6.294,
+    "event_id": "EVT-00435",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:30:00",
+    "torque_nm": 47.001
+  },
+  {
+    "angle_deg": 94.281,
+    "current_a": 6.552,
+    "event_id": "EVT-00436",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:32:00",
+    "torque_nm": 48.064
+  },
+  {
+    "angle_deg": 95.651,
+    "current_a": 6.65,
+    "event_id": "EVT-00437",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:34:00",
+    "torque_nm": 47.43
+  },
+  {
+    "angle_deg": 92.407,
+    "current_a": 6.49,
+    "event_id": "EVT-00438",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:36:00",
+    "torque_nm": 47.957
+  },
+  {
+    "angle_deg": 91.443,
+    "current_a": 6.501,
+    "event_id": "EVT-00439",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:38:00",
+    "torque_nm": 46.965
+  },
+  {
+    "angle_deg": 89.436,
+    "current_a": 6.41,
+    "event_id": "EVT-00440",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:40:00",
+    "torque_nm": 48.208
+  },
+  {
+    "angle_deg": 96.813,
+    "current_a": 6.456,
+    "event_id": "EVT-00441",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:42:00",
+    "torque_nm": 47.744
+  },
+  {
+    "angle_deg": 95.398,
+    "current_a": 6.262,
+    "event_id": "EVT-00442",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:44:00",
+    "torque_nm": 47.407
+  },
+  {
+    "angle_deg": 91.833,
+    "current_a": 6.158,
+    "event_id": "EVT-00443",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:46:00",
+    "torque_nm": 48.677
+  },
+  {
+    "angle_deg": 95.293,
+    "current_a": 6.441,
+    "event_id": "EVT-00444",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:48:00",
+    "torque_nm": 47.956
+  },
+  {
+    "angle_deg": 94.756,
+    "current_a": 6.299,
+    "event_id": "EVT-00445",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:50:00",
+    "torque_nm": 48.126
+  },
+  {
+    "angle_deg": 93.754,
+    "current_a": 6.327,
+    "event_id": "EVT-00446",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:52:00",
+    "torque_nm": 47.839
+  },
+  {
+    "angle_deg": 93.596,
+    "current_a": 6.794,
+    "event_id": "EVT-00447",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:54:00",
+    "torque_nm": 48.265
+  },
+  {
+    "angle_deg": 99.504,
+    "current_a": 6.527,
+    "event_id": "EVT-00448",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:56:00",
+    "torque_nm": 47.722
+  },
+  {
+    "angle_deg": 96.553,
+    "current_a": 6.619,
+    "event_id": "EVT-00449",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T12:58:00",
+    "torque_nm": 48.153
+  },
+  {
+    "angle_deg": 97.374,
+    "current_a": 6.371,
+    "event_id": "EVT-00450",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:00:00",
+    "torque_nm": 47.764
+  },
+  {
+    "angle_deg": 96.621,
+    "current_a": 6.387,
+    "event_id": "EVT-00451",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:02:00",
+    "torque_nm": 47.451
+  },
+  {
+    "angle_deg": 95.606,
+    "current_a": 6.501,
+    "event_id": "EVT-00452",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:04:00",
+    "torque_nm": 48.324
+  },
+  {
+    "angle_deg": 93.867,
+    "current_a": 6.264,
+    "event_id": "EVT-00453",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:06:00",
+    "torque_nm": 47.95
+  },
+  {
+    "angle_deg": 93.259,
+    "current_a": 6.369,
+    "event_id": "EVT-00454",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:08:00",
+    "torque_nm": 47.141
+  },
+  {
+    "angle_deg": 92.869,
+    "current_a": 6.544,
+    "event_id": "EVT-00455",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:10:00",
+    "torque_nm": 48.004
+  },
+  {
+    "angle_deg": 97.012,
+    "current_a": 6.524,
+    "event_id": "EVT-00456",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:12:00",
+    "torque_nm": 48.623
+  },
+  {
+    "angle_deg": 97.626,
+    "current_a": 6.477,
+    "event_id": "EVT-00457",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:14:00",
+    "torque_nm": 47.419
+  },
+  {
+    "angle_deg": 95.65,
+    "current_a": 6.463,
+    "event_id": "EVT-00458",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:16:00",
+    "torque_nm": 47.88
+  },
+  {
+    "angle_deg": 94.876,
+    "current_a": 6.367,
+    "event_id": "EVT-00459",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:18:00",
+    "torque_nm": 48.194
+  },
+  {
+    "angle_deg": 91.357,
+    "current_a": 6.535,
+    "event_id": "EVT-00460",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:20:00",
+    "torque_nm": 48.417
+  },
+  {
+    "angle_deg": 95.123,
+    "current_a": 6.214,
+    "event_id": "EVT-00461",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:22:00",
+    "torque_nm": 48.156
+  },
+  {
+    "angle_deg": 93.004,
+    "current_a": 6.469,
+    "event_id": "EVT-00462",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:24:00",
+    "torque_nm": 46.97
+  },
+  {
+    "angle_deg": 93.593,
+    "current_a": 6.395,
+    "event_id": "EVT-00463",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:26:00",
+    "torque_nm": 48.458
+  },
+  {
+    "angle_deg": 94.579,
+    "current_a": 6.385,
+    "event_id": "EVT-00464",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:28:00",
+    "torque_nm": 48.342
+  },
+  {
+    "angle_deg": 97.538,
+    "current_a": 6.423,
+    "event_id": "EVT-00465",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:30:00",
+    "torque_nm": 47.481
+  },
+  {
+    "angle_deg": 98.326,
+    "current_a": 6.266,
+    "event_id": "EVT-00466",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:32:00",
+    "torque_nm": 48.067
+  },
+  {
+    "angle_deg": 95.003,
+    "current_a": 6.502,
+    "event_id": "EVT-00467",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:34:00",
+    "torque_nm": 48.167
+  },
+  {
+    "angle_deg": 97.162,
+    "current_a": 6.413,
+    "event_id": "EVT-00468",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:36:00",
+    "torque_nm": 47.944
+  },
+  {
+    "angle_deg": 96.281,
+    "current_a": 6.384,
+    "event_id": "EVT-00469",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:38:00",
+    "torque_nm": 47.658
+  },
+  {
+    "angle_deg": 96.762,
+    "current_a": 6.311,
+    "event_id": "EVT-00470",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:40:00",
+    "torque_nm": 46.969
+  },
+  {
+    "angle_deg": 97.341,
+    "current_a": 6.561,
+    "event_id": "EVT-00471",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:42:00",
+    "torque_nm": 47.21
+  },
+  {
+    "angle_deg": 95.113,
+    "current_a": 6.52,
+    "event_id": "EVT-00472",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:44:00",
+    "torque_nm": 47.767
+  },
+  {
+    "angle_deg": 96.584,
+    "current_a": 6.424,
+    "event_id": "EVT-00473",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:46:00",
+    "torque_nm": 47.94
+  },
+  {
+    "angle_deg": 95.828,
+    "current_a": 6.476,
+    "event_id": "EVT-00474",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:48:00",
+    "torque_nm": 47.57
+  },
+  {
+    "angle_deg": 96.009,
+    "current_a": 6.453,
+    "event_id": "EVT-00475",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:50:00",
+    "torque_nm": 47.442
+  },
+  {
+    "angle_deg": 94.057,
+    "current_a": 6.28,
+    "event_id": "EVT-00476",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:52:00",
+    "torque_nm": 47.773
+  },
+  {
+    "angle_deg": 92.053,
+    "current_a": 6.483,
+    "event_id": "EVT-00477",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:54:00",
+    "torque_nm": 48.306
+  },
+  {
+    "angle_deg": 96.701,
+    "current_a": 6.305,
+    "event_id": "EVT-00478",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:56:00",
+    "torque_nm": 48.621
+  },
+  {
+    "angle_deg": 92.731,
+    "current_a": 6.355,
+    "event_id": "EVT-00479",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T13:58:00",
+    "torque_nm": 48.994
+  },
+  {
+    "angle_deg": 94.861,
+    "current_a": 6.335,
+    "event_id": "EVT-00480",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T14:00:00",
+    "torque_nm": 48.385
+  },
+  {
+    "angle_deg": 94.591,
+    "current_a": 6.485,
+    "event_id": "EVT-00481",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T14:02:00",
+    "torque_nm": 48.145
+  },
+  {
+    "angle_deg": 93.626,
+    "current_a": 6.491,
+    "event_id": "EVT-00482",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T14:04:00",
+    "torque_nm": 49.14
+  },
+  {
+    "angle_deg": 93.676,
+    "current_a": 6.485,
+    "event_id": "EVT-00483",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T14:06:00",
+    "torque_nm": 48.122
+  },
+  {
+    "angle_deg": 95.9,
+    "current_a": 6.292,
+    "event_id": "EVT-00484",
+    "retry_count": 0.0,
+    "scenario_label": "normal",
+    "timestamp": "2026-07-14T14:08:00",
+    "torque_nm": 48.477
+  },
+  {
+    "angle_deg": 94.754,
+    "current_a": 6.632,
+    "event_id": "EVT-00485",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:10:00",
+    "torque_nm": 47.891
+  },
+  {
+    "angle_deg": 94.378,
+    "current_a": 6.394,
+    "event_id": "EVT-00486",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:12:00",
+    "torque_nm": 48.579
+  },
+  {
+    "angle_deg": 100.389,
+    "current_a": 6.544,
+    "event_id": "EVT-00487",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:14:00",
+    "torque_nm": 48.076
+  },
+  {
+    "angle_deg": 96.426,
+    "current_a": 6.459,
+    "event_id": "EVT-00488",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:16:00",
+    "torque_nm": 48.196
+  },
+  {
+    "angle_deg": 95.129,
+    "current_a": 6.413,
+    "event_id": "EVT-00489",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:18:00",
+    "torque_nm": 48.388
+  },
+  {
+    "angle_deg": 93.814,
+    "current_a": 6.513,
+    "event_id": "EVT-00490",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:20:00",
+    "torque_nm": 49.015
+  },
+  {
+    "angle_deg": 93.741,
+    "current_a": 6.619,
+    "event_id": "EVT-00491",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:22:00",
+    "torque_nm": 48.497
+  },
+  {
+    "angle_deg": 96.979,
+    "current_a": 6.409,
+    "event_id": "EVT-00492",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:24:00",
+    "torque_nm": 48.937
+  },
+  {
+    "angle_deg": 92.254,
+    "current_a": 6.408,
+    "event_id": "EVT-00493",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:26:00",
+    "torque_nm": 48.234
+  },
+  {
+    "angle_deg": 88.801,
+    "current_a": 6.455,
+    "event_id": "EVT-00494",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:28:00",
+    "torque_nm": 48.231
+  },
+  {
+    "angle_deg": 97.507,
+    "current_a": 6.602,
+    "event_id": "EVT-00495",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:30:00",
+    "torque_nm": 47.6
+  },
+  {
+    "angle_deg": 94.619,
+    "current_a": 6.592,
+    "event_id": "EVT-00496",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:32:00",
+    "torque_nm": 47.266
+  },
+  {
+    "angle_deg": 94.848,
+    "current_a": 6.708,
+    "event_id": "EVT-00497",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:34:00",
+    "torque_nm": 48.124
+  },
+  {
+    "angle_deg": 95.82,
+    "current_a": 6.398,
+    "event_id": "EVT-00498",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:36:00",
+    "torque_nm": 48.652
+  },
+  {
+    "angle_deg": 89.758,
+    "current_a": 6.74,
+    "event_id": "EVT-00499",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:38:00",
+    "torque_nm": 50.224
+  },
+  {
+    "angle_deg": 95.735,
+    "current_a": 6.552,
+    "event_id": "EVT-00500",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:40:00",
+    "torque_nm": 48.896
+  },
+  {
+    "angle_deg": 91.76,
+    "current_a": 6.488,
+    "event_id": "EVT-00501",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:42:00",
+    "torque_nm": 48.946
+  },
+  {
+    "angle_deg": 99.452,
+    "current_a": 6.35,
+    "event_id": "EVT-00502",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:44:00",
+    "torque_nm": 49.263
+  },
+  {
+    "angle_deg": 95.566,
+    "current_a": 6.526,
+    "event_id": "EVT-00503",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:46:00",
+    "torque_nm": 49.865
+  },
+  {
+    "angle_deg": 89.759,
+    "current_a": 6.682,
+    "event_id": "EVT-00504",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:48:00",
+    "torque_nm": 49.144
+  },
+  {
+    "angle_deg": 93.307,
+    "current_a": 6.381,
+    "event_id": "EVT-00505",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:50:00",
+    "torque_nm": 48.787
+  },
+  {
+    "angle_deg": 89.45,
+    "current_a": 6.665,
+    "event_id": "EVT-00506",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:52:00",
+    "torque_nm": 48.932
+  },
+  {
+    "angle_deg": 94.967,
+    "current_a": 6.685,
+    "event_id": "EVT-00507",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:54:00",
+    "torque_nm": 49.393
+  },
+  {
+    "angle_deg": 94.05,
+    "current_a": 6.653,
+    "event_id": "EVT-00508",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:56:00",
+    "torque_nm": 49.124
+  },
+  {
+    "angle_deg": 88.525,
+    "current_a": 6.55,
+    "event_id": "EVT-00509",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T14:58:00",
+    "torque_nm": 48.786
+  },
+  {
+    "angle_deg": 91.262,
+    "current_a": 6.564,
+    "event_id": "EVT-00510",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:00:00",
+    "torque_nm": 49.121
+  },
+  {
+    "angle_deg": 95.589,
+    "current_a": 6.724,
+    "event_id": "EVT-00511",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:02:00",
+    "torque_nm": 48.844
+  },
+  {
+    "angle_deg": 99.147,
+    "current_a": 6.557,
+    "event_id": "EVT-00512",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:04:00",
+    "torque_nm": 49.107
+  },
+  {
+    "angle_deg": 85.715,
+    "current_a": 6.827,
+    "event_id": "EVT-00513",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:06:00",
+    "torque_nm": 49.821
+  },
+  {
+    "angle_deg": 86.406,
+    "current_a": 6.882,
+    "event_id": "EVT-00514",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:08:00",
+    "torque_nm": 49.567
+  },
+  {
+    "angle_deg": 90.491,
+    "current_a": 6.678,
+    "event_id": "EVT-00515",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:10:00",
+    "torque_nm": 48.425
+  },
+  {
+    "angle_deg": 86.475,
+    "current_a": 6.856,
+    "event_id": "EVT-00516",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:12:00",
+    "torque_nm": 47.796
+  },
+  {
+    "angle_deg": 104.705,
+    "current_a": 6.676,
+    "event_id": "EVT-00517",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:14:00",
+    "torque_nm": 49.569
+  },
+  {
+    "angle_deg": 87.729,
+    "current_a": 6.749,
+    "event_id": "EVT-00518",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:16:00",
+    "torque_nm": 50.22
+  },
+  {
+    "angle_deg": 97.202,
+    "current_a": 6.625,
+    "event_id": "EVT-00519",
+    "retry_count": 1.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:18:00",
+    "torque_nm": 48.716
+  },
+  {
+    "angle_deg": 93.705,
+    "current_a": 6.766,
+    "event_id": "EVT-00520",
+    "retry_count": 0.0,
+    "scenario_label": "hidden_risk",
+    "timestamp": "2026-07-14T15:20:00",
+    "torque_nm": 48.737
+  }
+]

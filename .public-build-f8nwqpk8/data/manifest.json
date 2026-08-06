@@ -1,0 +1,20 @@
+{
+  "dataset": "tightening_events_demo.csv",
+  "generated_by": "scripts/generate_demo_data.py",
+  "points": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05"
+  ],
+  "primary_scenario": {
+    "description": "扭矩仍在规格内，但均值偏移、角度离散和重试率同步上升。",
+    "id": "hidden_torque_drift",
+    "point": "P03"
+  },
+  "real_personal_data": false,
+  "records": 820,
+  "seed": 20260717,
+  "seres_internal_data": false
+}

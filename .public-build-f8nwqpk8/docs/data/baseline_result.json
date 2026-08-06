@@ -1,0 +1,31 @@
+{
+  "analysis_window": {
+    "baseline_count": 100,
+    "recent_count": 24
+  },
+  "card_id": "TG-42A017F8424C7F4C95AD88F0C1ED4B46",
+  "display_contract": "browser_read_only",
+  "generated_by": "torque_guard.risk.RiskAnalyzer",
+  "metrics": {
+    "angle_std_ratio": 1.0,
+    "baseline_mean_nm": 48.126,
+    "baseline_sigma_nm": 0.617,
+    "calibration_days_remaining": 25,
+    "in_spec_rate": 1.0,
+    "mean_shift_sigma": 0.0,
+    "recent_cpk": 1.96,
+    "recent_mean_nm": 48.126,
+    "retry_recent": 0.0,
+    "rule_ids": []
+  },
+  "risk_level": "low",
+  "risk_score": 39,
+  "scenario": "baseline",
+  "schema_version": "1.0",
+  "score_breakdown": {
+    "context": 7,
+    "equipment_health": 0,
+    "process_stability": 10,
+    "quality_impact": 22
+  }
+}

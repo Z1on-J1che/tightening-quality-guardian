@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+*.egg-info/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Private live-integration artifacts (approver identity, request IDs, remote IDs).
+.local/
